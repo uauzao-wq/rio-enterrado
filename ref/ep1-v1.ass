@@ -1,0 +1,131 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: C,Anton,104,&H00FFFFFF,&H00FFFFFF,&H00100C0C,&H80000000,0,0,0,0,100,100,1,0,1,8,3,2,90,90,520,1
+Style: T,Anton,150,&H00FFFFFF,&H00FFFFFF,&H00100C0C,&H80000000,0,0,0,0,100,100,2,0,1,9,4,5,60,60,0,1
+Style: E,Anton,66,&H001E96FF,&H00FFFFFF,&H00100C0C,&H80000000,0,0,0,0,100,100,4,0,1,6,2,5,60,60,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.55,0:00:01.49,C,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\1c&H00FFFF&}PROFESSOR!{\1c&HFFFFFF&}
+Dialogue: 0,0:00:01.71,0:00:01.90,C,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\1c&H00FFFF&}VÃO{\1c&HFFFFFF&} FECHAR A
+Dialogue: 0,0:00:01.90,0:00:02.20,C,,0,0,0,,VÃO {\1c&H00FFFF&}FECHAR{\1c&HFFFFFF&} A
+Dialogue: 0,0:00:02.20,0:00:02.22,C,,0,0,0,,VÃO FECHAR {\1c&H00FFFF&}A{\1c&HFFFFFF&}
+Dialogue: 0,0:00:02.19,0:00:03.13,C,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\1c&H00FFFF&}ACADEMIA!{\1c&HFFFFFF&}
+Dialogue: 0,0:00:04.33,0:00:04.98,C,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\1c&H1E96FF&}CALMA.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:04.95,0:00:05.12,C,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\1c&H1E96FF&}QUEM{\1c&HFFFFFF&} TE FALOU?
+Dialogue: 0,0:00:05.12,0:00:05.22,C,,0,0,0,,QUEM {\1c&H1E96FF&}TE{\1c&HFFFFFF&} FALOU?
+Dialogue: 0,0:00:05.22,0:00:05.81,C,,0,0,0,,QUEM TE {\1c&H1E96FF&}FALOU?{\1c&HFFFFFF&}
+Dialogue: 0,0:00:06.51,0:00:07.05,C,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\1c&H00FFFF&}TÁ...{\1c&HFFFFFF&}
+Dialogue: 0,0:00:07.07,0:00:07.22,C,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\1c&H00FFFF&}TÁ{\1c&HFFFFFF&} NA CARTA!
+Dialogue: 0,0:00:07.22,0:00:07.38,C,,0,0,0,,TÁ {\1c&H00FFFF&}NA{\1c&HFFFFFF&} CARTA!
+Dialogue: 0,0:00:07.38,0:00:08.07,C,,0,0,0,,TÁ NA {\1c&H00FFFF&}CARTA!{\1c&HFFFFFF&}
+Dialogue: 0,0:00:08.11,0:00:08.48,C,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\1c&H00FFFF&}TRINTA{\1c&HFFFFFF&} DIAS!
+Dialogue: 0,0:00:08.48,0:00:09.23,C,,0,0,0,,TRINTA {\1c&H00FFFF&}DIAS!{\1c&HFFFFFF&}
+Dialogue: 0,0:00:15.59,0:00:15.82,C,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\1c&H1E96FF&}ESSA{\1c&HFFFFFF&} ASSINATURA...
+Dialogue: 0,0:00:15.82,0:00:16.75,C,,0,0,0,,ESSA {\1c&H1E96FF&}ASSINATURA...{\1c&HFFFFFF&}
+Dialogue: 0,0:00:17.11,0:00:17.34,C,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\1c&H1E96FF&}NÃO{\1c&HFFFFFF&} PODE SER.
+Dialogue: 0,0:00:17.34,0:00:17.62,C,,0,0,0,,NÃO {\1c&H1E96FF&}PODE{\1c&HFFFFFF&} SER.
+Dialogue: 0,0:00:17.62,0:00:18.31,C,,0,0,0,,NÃO PODE {\1c&H1E96FF&}SER.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:20.43,0:00:20.66,C,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\1c&H00FFFF&}QUEM{\1c&HFFFFFF&} É ESSE
+Dialogue: 0,0:00:20.66,0:00:20.76,C,,0,0,0,,QUEM {\1c&H00FFFF&}É{\1c&HFFFFFF&} ESSE
+Dialogue: 0,0:00:20.76,0:00:20.94,C,,0,0,0,,QUEM É {\1c&H00FFFF&}ESSE{\1c&HFFFFFF&}
+Dialogue: 0,0:00:20.91,0:00:21.10,C,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\1c&H00FFFF&}NA{\1c&HFFFFFF&} FOTO?
+Dialogue: 0,0:00:21.10,0:00:21.75,C,,0,0,0,,NA {\1c&H00FFFF&}FOTO?{\1c&HFFFFFF&}
+Dialogue: 0,0:00:21.99,0:00:22.71,C,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\1c&H1E96FF&}RENAN.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:23.09,0:00:23.28,C,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\1c&H1E96FF&}ERA{\1c&HFFFFFF&} MEU IRMÃO
+Dialogue: 0,0:00:23.28,0:00:23.42,C,,0,0,0,,ERA {\1c&H1E96FF&}MEU{\1c&HFFFFFF&} IRMÃO
+Dialogue: 0,0:00:23.42,0:00:23.66,C,,0,0,0,,ERA MEU {\1c&H1E96FF&}IRMÃO{\1c&HFFFFFF&}
+Dialogue: 0,0:00:23.63,0:00:23.82,C,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\1c&H1E96FF&}DE{\1c&HFFFFFF&} VIDA.
+Dialogue: 0,0:00:23.82,0:00:24.43,C,,0,0,0,,DE {\1c&H1E96FF&}VIDA.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:24.49,0:00:24.62,C,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\1c&H00FFFF&}E{\1c&HFFFFFF&} CADÊ ELE?
+Dialogue: 0,0:00:24.62,0:00:24.94,C,,0,0,0,,E {\1c&H00FFFF&}CADÊ{\1c&HFFFFFF&} ELE?
+Dialogue: 0,0:00:24.94,0:00:25.57,C,,0,0,0,,E CADÊ {\1c&H00FFFF&}ELE?{\1c&HFFFFFF&}
+Dialogue: 0,0:00:26.43,0:00:26.60,C,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\1c&H1E96FF&}ME{\1c&HFFFFFF&} TRAIU.
+Dialogue: 0,0:00:26.60,0:00:27.29,C,,0,0,0,,ME {\1c&H1E96FF&}TRAIU.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:27.33,0:00:27.68,C,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\1c&H1E96FF&}LEVOU{\1c&HFFFFFF&} TUDO.
+Dialogue: 0,0:00:27.68,0:00:28.27,C,,0,0,0,,LEVOU {\1c&H1E96FF&}TUDO.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:28.53,0:00:28.82,C,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\1c&H1E96FF&}MENOS{\1c&HFFFFFF&} ESSA ACADEMIA.
+Dialogue: 0,0:00:28.82,0:00:28.96,C,,0,0,0,,MENOS {\1c&H1E96FF&}ESSA{\1c&HFFFFFF&} ACADEMIA.
+Dialogue: 0,0:00:28.96,0:00:29.79,C,,0,0,0,,MENOS ESSA {\1c&H1E96FF&}ACADEMIA.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:29.77,0:00:30.55,C,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\1c&H00FFFF&}IRMÃO...{\1c&HFFFFFF&}
+Dialogue: 0,0:00:30.53,0:00:30.76,C,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\1c&H00FFFF&}FAZ{\1c&HFFFFFF&} CADA COISA,
+Dialogue: 0,0:00:30.76,0:00:31.06,C,,0,0,0,,FAZ {\1c&H00FFFF&}CADA{\1c&HFFFFFF&} COISA,
+Dialogue: 0,0:00:31.06,0:00:31.40,C,,0,0,0,,FAZ CADA {\1c&H00FFFF&}COISA,{\1c&HFFFFFF&}
+Dialogue: 0,0:00:31.37,0:00:31.90,C,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\1c&H00FFFF&}NÉ?{\1c&HFFFFFF&}
+Dialogue: 0,0:00:33.33,0:00:33.80,C,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\1c&H4040FF&}MENOS{\1c&HFFFFFF&} ESSA...
+Dialogue: 0,0:00:33.80,0:00:34.51,C,,0,0,0,,MENOS {\1c&H4040FF&}ESSA...{\1c&HFFFFFF&}
+Dialogue: 0,0:00:34.61,0:00:34.80,C,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\1c&H4040FF&}POR{\1c&HFFFFFF&} ENQUANTO.
+Dialogue: 0,0:00:34.80,0:00:35.65,C,,0,0,0,,POR {\1c&H4040FF&}ENQUANTO.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:36.55,0:00:36.86,C,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\1c&H1E96FF&}SOME{\1c&HFFFFFF&} DAQUI,
+Dialogue: 0,0:00:36.86,0:00:37.24,C,,0,0,0,,SOME {\1c&H1E96FF&}DAQUI,{\1c&HFFFFFF&}
+Dialogue: 0,0:00:37.21,0:00:37.91,C,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\1c&H1E96FF&}RENAN!{\1c&HFFFFFF&}
+Dialogue: 0,0:00:38.51,0:00:38.88,C,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\1c&H4040FF&}COMPREI{\1c&HFFFFFF&} O PRÉDIO.
+Dialogue: 0,0:00:38.88,0:00:39.02,C,,0,0,0,,COMPREI {\1c&H4040FF&}O{\1c&HFFFFFF&} PRÉDIO.
+Dialogue: 0,0:00:39.02,0:00:39.73,C,,0,0,0,,COMPREI O {\1c&H4040FF&}PRÉDIO.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:39.81,0:00:39.98,C,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\1c&H4040FF&}MAS{\1c&HFFFFFF&} TE DOU
+Dialogue: 0,0:00:39.98,0:00:40.10,C,,0,0,0,,MAS {\1c&H4040FF&}TE{\1c&HFFFFFF&} DOU
+Dialogue: 0,0:00:40.10,0:00:40.22,C,,0,0,0,,MAS TE {\1c&H4040FF&}DOU{\1c&HFFFFFF&}
+Dialogue: 0,0:00:40.19,0:00:40.44,C,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\1c&H4040FF&}UMA{\1c&HFFFFFF&} CHANCE:
+Dialogue: 0,0:00:40.44,0:00:41.21,C,,0,0,0,,UMA {\1c&H4040FF&}CHANCE:{\1c&HFFFFFF&}
+Dialogue: 0,0:00:41.21,0:00:41.44,C,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\1c&H4040FF&}TEU{\1c&HFFFFFF&} ALUNO CONTRA
+Dialogue: 0,0:00:41.44,0:00:42.00,C,,0,0,0,,TEU {\1c&H4040FF&}ALUNO{\1c&HFFFFFF&} CONTRA
+Dialogue: 0,0:00:42.00,0:00:42.24,C,,0,0,0,,TEU ALUNO {\1c&H4040FF&}CONTRA{\1c&HFFFFFF&}
+Dialogue: 0,0:00:42.21,0:00:42.36,C,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\1c&H4040FF&}O{\1c&HFFFFFF&} MEU.
+Dialogue: 0,0:00:42.36,0:00:42.91,C,,0,0,0,,O {\1c&H4040FF&}MEU.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:42.89,0:00:43.10,C,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\1c&H4040FF&}QUEM{\1c&HFFFFFF&} EVOLUIR MAIS
+Dialogue: 0,0:00:43.10,0:00:43.50,C,,0,0,0,,QUEM {\1c&H4040FF&}EVOLUIR{\1c&HFFFFFF&} MAIS
+Dialogue: 0,0:00:43.50,0:00:43.70,C,,0,0,0,,QUEM EVOLUIR {\1c&H4040FF&}MAIS{\1c&HFFFFFF&}
+Dialogue: 0,0:00:43.67,0:00:43.82,C,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\1c&H4040FF&}EM{\1c&HFFFFFF&} TRINTA DIAS,
+Dialogue: 0,0:00:43.82,0:00:44.16,C,,0,0,0,,EM {\1c&H4040FF&}TRINTA{\1c&HFFFFFF&} DIAS,
+Dialogue: 0,0:00:44.16,0:00:44.91,C,,0,0,0,,EM TRINTA {\1c&H4040FF&}DIAS,{\1c&HFFFFFF&}
+Dialogue: 0,0:00:45.07,0:00:45.79,C,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\1c&H4040FF&}LEVA.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:45.99,0:00:46.16,C,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\1c&H1E96FF&}NÃO{\1c&HFFFFFF&} TENHO ALUNO
+Dialogue: 0,0:00:46.16,0:00:46.32,C,,0,0,0,,NÃO {\1c&H1E96FF&}TENHO{\1c&HFFFFFF&} ALUNO
+Dialogue: 0,0:00:46.32,0:00:46.60,C,,0,0,0,,NÃO TENHO {\1c&H1E96FF&}ALUNO{\1c&HFFFFFF&}
+Dialogue: 0,0:00:46.57,0:00:47.27,C,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\1c&H1E96FF&}PRONTO.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:48.27,0:00:48.52,C,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\1c&H00FFFF&}TEM{\1c&HFFFFFF&} EU!
+Dialogue: 0,0:00:48.52,0:00:49.15,C,,0,0,0,,TEM {\1c&H00FFFF&}EU!{\1c&HFFFFFF&}
+Dialogue: 0,0:00:50.29,0:00:50.56,C,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\1c&H4040FF&}ESSE{\1c&HFFFFFF&} AÍ SOME
+Dialogue: 0,0:00:50.56,0:00:50.78,C,,0,0,0,,ESSE {\1c&H4040FF&}AÍ{\1c&HFFFFFF&} SOME
+Dialogue: 0,0:00:50.78,0:00:51.06,C,,0,0,0,,ESSE AÍ {\1c&H4040FF&}SOME{\1c&HFFFFFF&}
+Dialogue: 0,0:00:51.03,0:00:51.10,C,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\1c&H4040FF&}EM{\1c&HFFFFFF&} UMA SEMANA.
+Dialogue: 0,0:00:51.10,0:00:51.30,C,,0,0,0,,EM {\1c&H4040FF&}UMA{\1c&HFFFFFF&} SEMANA.
+Dialogue: 0,0:00:51.30,0:00:52.09,C,,0,0,0,,EM UMA {\1c&H4040FF&}SEMANA.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:52.23,0:00:52.54,C,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\1c&H1E96FF&}ENTÃO{\1c&HFFFFFF&} VEM TRÊS
+Dialogue: 0,0:00:52.54,0:00:52.72,C,,0,0,0,,ENTÃO {\1c&H1E96FF&}VEM{\1c&HFFFFFF&} TRÊS
+Dialogue: 0,0:00:52.72,0:00:52.96,C,,0,0,0,,ENTÃO VEM {\1c&H1E96FF&}TRÊS{\1c&HFFFFFF&}
+Dialogue: 0,0:00:52.93,0:00:53.14,C,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\1c&H1E96FF&}VEZES{\1c&HFFFFFF&} NA SEMANA,
+Dialogue: 0,0:00:53.14,0:00:53.30,C,,0,0,0,,VEZES {\1c&H1E96FF&}NA{\1c&HFFFFFF&} SEMANA,
+Dialogue: 0,0:00:53.30,0:00:53.66,C,,0,0,0,,VEZES NA {\1c&H1E96FF&}SEMANA,{\1c&HFFFFFF&}
+Dialogue: 0,0:00:53.63,0:00:54.35,C,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\1c&H1E96FF&}TONHÃO.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:54.33,0:00:54.88,C,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\1c&H1E96FF&}CONSTÂNCIA{\1c&HFFFFFF&} GANHA DE
+Dialogue: 0,0:00:54.88,0:00:55.08,C,,0,0,0,,CONSTÂNCIA {\1c&H1E96FF&}GANHA{\1c&HFFFFFF&} DE
+Dialogue: 0,0:00:55.08,0:00:55.18,C,,0,0,0,,CONSTÂNCIA GANHA {\1c&H1E96FF&}DE{\1c&HFFFFFF&}
+Dialogue: 0,0:00:55.15,0:00:55.89,C,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\1c&H1E96FF&}PRESSA.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:57.19,0:00:57.38,C,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\1c&H00FFFF&}ELE{\1c&HFFFFFF&} ME ESCOLHEU.
+Dialogue: 0,0:00:57.38,0:00:57.46,C,,0,0,0,,ELE {\1c&H00FFFF&}ME{\1c&HFFFFFF&} ESCOLHEU.
+Dialogue: 0,0:00:57.46,0:00:58.25,C,,0,0,0,,ELE ME {\1c&H00FFFF&}ESCOLHEU.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:58.41,0:00:58.60,C,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\1c&H00FFFF&}VOU{\1c&HFFFFFF&} PERDER,
+Dialogue: 0,0:00:58.60,0:00:59.04,C,,0,0,0,,VOU {\1c&H00FFFF&}PERDER,{\1c&HFFFFFF&}
+Dialogue: 0,0:00:59.01,0:00:59.20,C,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\1c&H00FFFF&}COMO{\1c&HFFFFFF&} TU MANDOU...
+Dialogue: 0,0:00:59.20,0:00:59.30,C,,0,0,0,,COMO {\1c&H00FFFF&}TU{\1c&HFFFFFF&} MANDOU...
+Dialogue: 0,0:00:59.30,0:00:59.80,C,,0,0,0,,COMO TU {\1c&H00FFFF&}MANDOU...{\1c&HFFFFFF&}
+Dialogue: 0,0:00:59.77,0:01:00.55,C,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\1c&H00FFFF&}IRMÃO.{\1c&HFFFFFF&}
+Dialogue: 0,0:01:01.17,0:01:01.40,C,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\1c&H1E96FF&}TAVA{\1c&HFFFFFF&} LACRADO...
+Dialogue: 0,0:01:01.40,0:01:02.27,C,,0,0,0,,TAVA {\1c&H1E96FF&}LACRADO...{\1c&HFFFFFF&}
+Dialogue: 0,0:01:02.53,0:01:02.70,C,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\1c&H1E96FF&}COMO{\1c&HFFFFFF&} É QUE
+Dialogue: 0,0:01:02.70,0:01:02.78,C,,0,0,0,,COMO {\1c&H1E96FF&}É{\1c&HFFFFFF&} QUE
+Dialogue: 0,0:01:02.78,0:01:02.84,C,,0,0,0,,COMO É {\1c&H1E96FF&}QUE{\1c&HFFFFFF&}
+Dialogue: 0,0:01:02.81,0:01:02.96,C,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\1c&H1E96FF&}ELE{\1c&HFFFFFF&} JÁ SABIA?
+Dialogue: 0,0:01:02.96,0:01:03.10,C,,0,0,0,,ELE {\1c&H1E96FF&}JÁ{\1c&HFFFFFF&} SABIA?
+Dialogue: 0,0:01:03.10,0:01:04.15,C,,0,0,0,,ELE JÁ {\1c&H1E96FF&}SABIA?{\1c&HFFFFFF&}
+Dialogue: 1,0:00:00.25,0:00:03.20,T,,0,0,0,,{\fad(200,300)\pos(540,300)}TRINTA DIAS
+Dialogue: 1,0:00:00.45,0:00:03.20,E,,0,0,0,,{\fad(200,300)\pos(540,425)}EPISÓDIO 1
+Dialogue: 1,0:01:03.19,0:01:04.54,T,,0,0,0,,{\pos(540,1330)\fscx70\fscy70\t(0,140,\fscx100\fscy100)\1c&H1E96FF&}CONTINUA...
